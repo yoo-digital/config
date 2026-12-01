@@ -1,7 +1,7 @@
 {
   "name": "@yoo-digital/stylelint-config-sass",
   "description": "Stylelint configuration file containing rules for Sass projects",
-  "version": "5.0.0-canary.0",
+  "version": "5.0.0",
   "license": "MIT",
   "publishConfig": {
     "access": "public"

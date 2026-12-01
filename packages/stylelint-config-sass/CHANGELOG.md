@@ -1,5 +1,11 @@
 # Change log
 
+## 5.0.0
+
+### Major Changes
+
+- [#42](https://github.com/yoo-digital/config/pull/42) [`057af4e`](https://github.com/yoo-digital/config/commit/057af4e25704d8e6dd77c1e818ad12a78dd013ad) Thanks [@RadLikeWhoa](https://github.com/RadLikeWhoa)! - Require stylelint 18 (`peerDependencies.stylelint` is now `^18`). Updated `stylelint-config-standard` to `~41.1.0` (CSS), `stylelint-config-standard-scss` to `~18.0.0` (Sass), `stylelint-config-property-sort-order-smacss` to `~12.0.0` and `stylelint-order` to `~9.0.0`.
+
 ## 5.0.0-canary.0
 
 ### Major Changes
